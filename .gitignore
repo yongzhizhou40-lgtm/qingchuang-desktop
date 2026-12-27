@@ -1,0 +1,12 @@
+/build/
+/data/
+/.vs/
+*.lnk
+*.pdb
+*.log
+*.user
+*.bak
+*.zip
+.env
+Thumbs.db
+Desktop.ini
